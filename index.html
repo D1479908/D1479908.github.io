@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>✨ 星象運勢占卜 ✨</h1>
+            <p>集中精神，在心中默念你的問題，<br>然後點擊下方的魔晶石進行占卜。</p>
+            <div class="crystal-ball" id="draw-btn">
+                <canvas id="crystal-canvas" width="220" height="220"></canvas>
+                <div class="crystal-text">點擊占卜</div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <h2 id="result-title">🔮 你的專屬運勢 🔮</h2>
+            <div class="result-card">
+                <h3 id="fortune-type" class="fortune-type">大吉</h3>
+                <p id="fortune-desc" class="fortune-desc"></p>
+                <div class="categories">
+                    <div class="category">
+                        <span class="icon">💼</span>
+                        <strong>工作：</strong>
+                        <span id="res-work"></span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">📚</span>
+                        <strong>學業：</strong>
+                        <span id="res-study"></span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">❤️</span>
+                        <strong>愛情：</strong>
+                        <span id="res-love"></span>
+                    </div>
+                    <div class="category">
+                        <span class="icon">💰</span>
+                        <strong>金錢：</strong>
+                        <span id="res-money"></span>
+                    </div>
+                </div>
+                <p id="fortune-closing" class="fortune-closing"></p>
+            </div>
+            <button id="retry-btn" class="btn">再占卜一次 ↺</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
